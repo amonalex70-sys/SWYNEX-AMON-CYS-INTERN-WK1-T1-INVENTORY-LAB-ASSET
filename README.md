@@ -55,21 +55,22 @@ CSV dataset inspection and analysis.
 - Validation evidence and reproducible reporting.
 
 **Security Notice**: This exercise uses fictional practice data. No real client systems, production environments, or unauthorized accounts are accessed.
-## 📂 Input Datasets and Their Purpose
 
-The project uses three supplied CSV files:
+## 📂 Input Datasets and Workflow
 
-| Dataset | Purpose |
-|---|---|
-| `practice-data.csv` | Contains 24 practice records used to develop the asset register. |
-| `data-dictionary.csv` | Defines dataset fields, meanings, and applicable constraints. |
-| `validation-template.csv` | Records validation cases, expected results, observed results, and evidence. |
+The project uses three supplied CSV files, each supporting a specific stage of the asset inventory and validation process.
 
-### Data Handling
+| Dataset | Role | Purpose / Workflow |
+|---|---|---|
+| `practice-data.csv` | Primary input | Provides 24 practice records for asset identification and inventory development. |
+| `data-dictionary.csv` | Reference | Defines field meanings and guides data interpretation. |
+| `validation-template.csv` | Testing template | Records validation cases, expected results, observed results, and evidence. |
+
+### Data Preservation
 
 Original datasets are preserved in `data/input/`, while working copies are maintained in `data/output/` for analysis and processing.
 
-**Note:** The asset register is a project deliverable created from the supplied data, not an original input file.
+**Note:** The asset register is a project deliverable developed from the supplied data, not an original input file.
 
 ## 📖 Data Dictionary Analysis
 
