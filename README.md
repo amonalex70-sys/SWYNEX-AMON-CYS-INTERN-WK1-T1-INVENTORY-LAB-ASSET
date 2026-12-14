@@ -87,8 +87,22 @@ The data dictionary defines the six fields contained in the practice dataset and
 
 **Key Observation:** The dictionary defines six fields but does not include an explicit owner field. Asset ownership must therefore be verified from the supplied information rather than assumed.
 
-**Outcome:** These definitions will guide the inspection and validation of the practice dataset.
+<img width="672" height="163" alt="Data-dic-analysis" src="https://github.com/user-attachments/assets/783d64e6-a998-411f-af2c-bd11f64a14d3" />
 
+## 🔍 Initial Data Analysis
+
+The working dataset was examined using basic Linux command-line utilities to identify asset references and their associated services.
+
+### Analysis Activities
+
+- Identified distinct asset references using `awk` and `sort -u`.
+- Examined unique service values.
+- Checked asset-to-service relationships.
+- Verified the available dataset fields and checked for ownership information.
+
+**Observation**: The dataset contains six fields and does not include an explicit owner field. Ownership information must therefore be verified from other supplied task materials before completing the asset register.
+
+<img width="1264" height="551" alt="Data-prac analysis of assest and service" src="https://github.com/user-attachments/assets/84aa3d06-4869-4933-992d-3e6850fe8c5b" />
 
 
 
