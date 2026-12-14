@@ -20,32 +20,33 @@ Structured CSV Data Analysis and Asset Inventory Development
 
 ## 🛡️ Project Overview
 
-This project is part of the **SWYNEX Technologies Security Analyst Internship**, under the Project-Based Learning program.
+This project focuses on inventorying fictional lab assets through structured data analysis and validation.
 
-The assignment focuses on inventorying fictional lab assets using supplied practice datasets. It involves inspecting structured CSV files, interpreting data fields, identifying supplied assets and their owners, and developing a structured asset register.
+It involves examining supplied CSV datasets, interpreting data fields, identifying the available asset information, and developing a structured asset register.
 
-The implementation uses Python-based data analysis within a controlled Kali Linux environment, with emphasis on data accuracy, validation, documentation, and reproducibility.
+The implementation uses Python-based data analysis within a Kali Linux environment, emphasizing data accuracy, validation, documentation, and reproducibility.
 
 ## 🎯 Project Objectives
 
 The primary objectives of this project are to:
 
 - Inspect and understand the supplied CSV datasets.
-- Examine the data dictionary and interpret the available fields.
-- Identify and document the supplied fictional assets and their owners.
-- Develop a structured asset register from the original practice data.
+- Examine the data dictionary and interpret available fields.
+- Identify and document supplied fictional assets and their owners.
+- Develop a structured asset register from the source data.
 - Implement data validation and test documented constraints.
 - Evaluate normal, empty or missing, and invalid-input scenarios.
 - Preserve original datasets and document processing changes.
-- Maintain technical documentation and validation evidence on GitHub.
-
+- Maintain technical documentation and validation evidence.
+  
 ## 🛡️ Project Purpose and Scope
 
 This project provides practical experience in structured data handling and asset inventory development within a simulated cybersecurity audit environment.
 
 The scope includes:
 
-- CSV dataset inspection and analysis.
+CSV dataset inspection and analysis.
+
 - Data interpretation and field verification.
 - Asset identification and inventory development.
 - Data quality assessment.
@@ -53,7 +54,7 @@ The scope includes:
 - Documentation of assumptions and processing decisions.
 - Validation evidence and reproducible reporting.
 
-**Security Notice:** This exercise uses fictional practice data supplied for training purposes. No real client systems, production environments, or unauthorized accounts are accessed.
+Security Notice: This exercise uses fictional practice data. No real client systems, production environments, or unauthorized accounts are accessed.
 
 
 
