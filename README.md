@@ -107,6 +107,23 @@ Original input files will remain unchanged throughout the exercise.
 
 **Note:** The asset register is a project deliverable developed from the supplied information; it is not one of the original input datasets.
 
+## 📖 Data Dictionary Analysis
+
+The data dictionary defines the six fields contained in the practice dataset and provides examples to guide data interpretation.
+
+| Field | Example | Description |
+|---|---|---|
+| `event_id` | `EVENT-0001` | Synthetic identifier; preserve as text. |
+| `asset` | `LAB-02` | Fictional asset reference. |
+| `service` | `Installation` | Fictional service value. |
+| `severity` | `low` | Fictional severity value. |
+| `event_type` | `access_denied` | Fictional event type. |
+| `decision` | `allow` | Fictional decision value. |
+
+**Key Observation:** The dictionary defines six fields but does not include an explicit owner field. Asset ownership must therefore be verified from the supplied information rather than assumed.
+
+**Outcome:** These definitions will guide the inspection and validation of the practice dataset.
+
 
 
 
