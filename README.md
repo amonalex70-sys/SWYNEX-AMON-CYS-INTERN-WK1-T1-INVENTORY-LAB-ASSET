@@ -55,57 +55,21 @@ CSV dataset inspection and analysis.
 - Validation evidence and reproducible reporting.
 
 **Security Notice**: This exercise uses fictional practice data. No real client systems, production environments, or unauthorized accounts are accessed.
-
 ## 📂 Input Datasets and Their Purpose
 
-The project uses three supplied CSV files. Each serves a distinct purpose in the asset inventory and validation workflow.
+The project uses three supplied CSV files:
 
-1. Practice Data (practice-data.csv)
+| Dataset | Purpose |
+|---|---|
+| `practice-data.csv` | Contains 24 practice records used to develop the asset register. |
+| `data-dictionary.csv` | Defines dataset fields, meanings, and applicable constraints. |
+| `validation-template.csv` | Records validation cases, expected results, observed results, and evidence. |
 
-The primary dataset containing 24 practice records. It provides the information to be examined and processed when identifying and documenting the supplied fictional lab assets.
+### Data Handling
 
-Purpose:
-- Provides the source records for asset inventory development.
-- Supplies the fields required for data analysis.
-- Serves as the foundation for the asset register.
+Original datasets are preserved in `data/input/`, while working copies are maintained in `data/output/` for analysis and processing.
 
-2. Data Dictionary (data-dictionary.csv)
-
-A reference file that explains the fields contained in the practice dataset, including their meanings and applicable definitions.
-
-Purpose:
-- Understand the meaning of each data field.
-- Identify expected data formats and permitted values.
-- Establish documented constraints before processing.
-- Avoid incorrect interpretation of source records.
-
-3. Validation Template (validation-template.csv)
-
-A structured template for documenting data validation tests and their outcomes.
-
-Purpose:
-
-- Record individual validation test cases.
-- Define expected results for each test.
-- Document observed results and supporting evidence.
-- Evaluate normal, missing-input, and invalid-input scenarios.
-
-## Dataset Relationship and Workflow
-
-| Dataset                   | Role             | Project Application                                |
-| ------------------------- | ---------------- | -------------------------------------------------- |
-| `practice-data.csv`       | Primary input    | Asset identification and inventory development     |
-| `data-dictionary.csv`     | Reference input  | Field interpretation and constraint identification |
-| `validation-template.csv` | Testing template | Validation documentation and evidence recording    |
-
-
-## Data Preservation Strategy
-
-To maintain data integrity and reproducibility, the supplied files are preserved in the `data/input/` directory. Separate working copies are maintained in `data/output/` for analysis and processing.
-
-Original input files will remain unchanged throughout the exercise.
-
-**Note:** The asset register is a project deliverable developed from the supplied information; it is not one of the original input datasets.
+**Note:** The asset register is a project deliverable created from the supplied data, not an original input file.
 
 ## 📖 Data Dictionary Analysis
 
