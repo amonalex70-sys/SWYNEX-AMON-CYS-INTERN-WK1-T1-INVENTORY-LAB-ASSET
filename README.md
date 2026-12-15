@@ -112,7 +112,7 @@ The asset register was developed by consolidating the identified asset reference
 
 <img width="1366" height="622" alt="asset relation" src="https://github.com/user-attachments/assets/75a71cf5-d6a7-4ad0-a057-13049c8ed206" />
 
-## 🧪 Step 5: Empty Input Validation (T02)
+## 🧪 Step 5: Empty Input Validation 
 
 An empty test file was created using `touch` to simulate an input containing no data.
 
@@ -132,7 +132,7 @@ fi
 ```
 <img width="1366" height="622" alt="Empty-code-T02" src="https://github.com/user-attachments/assets/e20f4da0-61d1-4ec2-a35c-d7d128838b44" />
 
-## 🧪 Step 6: Constraint Violation Validation (T03)
+## 🧪 Step 6: Constraint Violation Validation 
 
 A separate test file was created using `nano` to simulate a record with a missing asset identifier.
 
