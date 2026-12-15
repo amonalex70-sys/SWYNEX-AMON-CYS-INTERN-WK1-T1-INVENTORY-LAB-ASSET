@@ -2,7 +2,7 @@
 
 # Inventory Lab Assets
 
-Structured CSV Data Analysis and Asset Inventory Development
+A practical cybersecurity lab project focused on asset inventory development, structured CSV data analysis, and data validation. Includes asset-to-service mapping, a consolidated asset register, validation testing, and documented evidence using Linux command-line tools.
 
 <p align="center">
   <img src="https://img.shields.io/badge/Project-Asset%20Inventory-404040?style=flat-square&labelColor=C00000" />
