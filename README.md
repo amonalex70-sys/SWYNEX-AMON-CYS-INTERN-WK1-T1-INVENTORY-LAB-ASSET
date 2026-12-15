@@ -128,7 +128,9 @@ if [ -s empty-input-test.csv ]; then
 else
     echo "PASS: Empty input detected"
 fi
+
 ```
+<img width="1366" height="622" alt="Empty-code-T02" src="https://github.com/user-attachments/assets/e20f4da0-61d1-4ec2-a35c-d7d128838b44" />
 
 ## 🧪 Step 6: Constraint Violation Validation (T03)
 
