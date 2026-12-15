@@ -134,16 +134,29 @@ During the project, attention was given to maintaining data integrity and avoidi
 
 **Solution:** Original CSV files were preserved in `Data/Input`, while working copies, the asset register, and validation test files were maintained in `Data/Output`.
 
-## 💡 What I Learned
+# 💡 What I Learned
 
-Through this project, I gained practical experience in:
+Through this project, I gained practical experience in structured data analysis and asset inventory development.
 
-1. **CSV Data Analysis:** Inspecting structured datasets using Linux command-line tools.
-2. **Asset Identification:** Identifying lab assets and mapping their associated services.
-3. **Asset Register Development:** Consolidating asset information into a structured inventory.
-4. **Data Validation:** Creating test scenarios for normal, empty, and invalid input.
-5. **Data Integrity:** Preserving original datasets while performing analysis on working copies.
-6. **Technical Documentation:** Recording procedures, test results, and evidence for reproducibility.
+The key concepts I learned include:
+
+### 1. CSV Data Analysis
+Using Linux command-line tools such as `awk`, `sort`, `uniq`, and `cut` to inspect and analyze structured datasets.
+
+### 2. Asset Identification
+Identifying unique fictional lab assets and determining their associated services from the supplied records.
+
+### 3. Asset Register Development
+Consolidating identified assets and their associated services into a structured asset register while documenting unavailable ownership information.
+
+### 4. Data Validation
+Creating separate test files to assess normal input, empty input, and constraint violations.
+
+### 5. Data Integrity
+Preserving original datasets and using working copies for analysis and testing.
+
+### 6. Technical Documentation
+Recording assumptions, procedures, validation results, and supporting evidence to make the work clear and reproducible.
 
 ## 🔐 Security & Ethical Use
 
@@ -161,12 +174,10 @@ Cybersecurity Student | Electronics & Telecommunications
 
 **LinkedIn:** [Amon Alex](https://www.linkedin.com/in/amon-lowasa-60877a42a/)
 
+
 ## **📌 Project Information**
 
-**Organization:** SWYNEX Technologies | **Program:** Cybersecurity Internship | **Domain:** Cloud & Emerging Technology | **Task:** Task 01 – Inventory Lab Assets | **Repository:** GitHub
-
-
-
+**Program:** Cybersecurity Internship at SWYNEX Technologies | **Week:** 01 | **Task:** Inventory Lab Assets | **Repository:** GitHub
 
 
 
