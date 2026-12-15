@@ -159,10 +159,6 @@ awk -F',' 'NR>1 && $1=="" {
 
 Three validation cases were executed to assess the asset register's completeness and its ability to detect invalid input.
 
-- T01 – Normal Input: Used the existing asset-register.csv to check for missing required fields.
-- T02 – Empty Input: Created empty-input-test.csv using touch to simulate an empty file and test empty-input detection.
-- T03 – Constraint Violation: Created constraint-test.csv using nano and inserted a record with a missing asset identifier to test whether invalid data could be detected.
-
 | Test ID | Test Case | Expected Result | Observed Result | Status | Evidence |
 |---|---|---|---|---|---|
 | T01 | Normal input | Complete records | No incomplete asset records | PASS | `asset-register.csv` |
