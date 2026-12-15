@@ -54,7 +54,13 @@ CSV dataset inspection and analysis.
 - Documentation of assumptions and processing decisions.
 - Validation evidence and reproducible reporting.
 
-## 📂 Input Datasets and Workflow
+## ⚙️ Practical Implementation
+
+This section documents the practical activities performed to analyze the supplied datasets, identify lab assets, develop the asset register, and validate the resulting inventory using Linux command-line tools.
+
+The implementation follows a structured workflow, from understanding the source data to producing and validating the final asset register.
+
+## 📂Step 1: Input Datasets and Workflow
 
 The project uses three supplied CSV files, each supporting a specific stage of the asset inventory and validation process.
 
@@ -64,7 +70,7 @@ The project uses three supplied CSV files, each supporting a specific stage of t
 | `data-dictionary.csv` | Reference | Defines field meanings and guides data interpretation. |
 | `validation-template.csv` | Testing template | Records validation cases, expected results, observed results, and evidence. |
 
-## 📖 Data Dictionary Analysis
+## Step 2: 📖 Data Dictionary Analysis
 
 The data dictionary defines the six fields contained in the practice dataset and provides examples to guide data interpretation.
 
@@ -79,7 +85,7 @@ The data dictionary defines the six fields contained in the practice dataset and
 
 <img width="672" height="163" alt="Data-dic-analysis" src="https://github.com/user-attachments/assets/783d64e6-a998-411f-af2c-bd11f64a14d3" />
 
-## 🔍 Initial Data Analysis
+## 🔍Step 3: Initial Data Analysis
 
 The working dataset was examined using basic Linux command-line utilities to identify asset references and their associated services.
 
@@ -92,7 +98,7 @@ The working dataset was examined using basic Linux command-line utilities to ide
 
 <img width="1264" height="551" alt="Data-prac analysis of assest and service" src="https://github.com/user-attachments/assets/84aa3d06-4869-4933-992d-3e6850fe8c5b" />
 
-## 📋 Asset Register Development
+## 📋Step 4: Asset Register Development
 
 The asset register was developed by consolidating the identified asset references and their associated services from the practice dataset.
 
@@ -106,7 +112,7 @@ The asset register was developed by consolidating the identified asset reference
 
 <img width="919" height="384" alt="T01-assest" src="https://github.com/user-attachments/assets/0aca82db-f1ee-4619-a9f9-21874b78bfae" />
 
-## 🧪 Data Validation and Testing
+## 🧪Step 5: Data Validation and Testing
 
 Three validation cases were executed to assess the asset register's completeness and its ability to detect invalid input.
 
@@ -117,6 +123,8 @@ Three validation cases were executed to assess the asset register's completeness
 | T03 | Constraint violation | Missing asset identifier detected | Missing asset identifier detected | PASS | `constraint-test.csv` |
 
 <img width="1132" height="423" alt="Validation" src="https://github.com/user-attachments/assets/bbbf1f3b-e72d-4ef8-b6dd-a386e14cc76f" />
+
+
 
 
 
