@@ -70,7 +70,7 @@ The project uses three supplied CSV files, each supporting a specific stage of t
 | `data-dictionary.csv` | Reference | Defines field meanings and guides data interpretation. |
 | `validation-template.csv` | Testing template | Records validation cases, expected results, observed results, and evidence. |
 
-## Step 2: 📖 Data Dictionary Analysis
+##  📖Step 2: Data Dictionary Analysis
 
 The data dictionary defines the six fields contained in the practice dataset and provides examples to guide data interpretation.
 
@@ -83,7 +83,7 @@ The data dictionary defines the six fields contained in the practice dataset and
 | `event_type` | `access_denied` | Fictional event type. |
 | `decision` | `allow` | Fictional decision value. |
 
-<img width="672" height="163" alt="Data-dic-analysis" src="https://github.com/user-attachments/assets/783d64e6-a998-411f-af2c-bd11f64a14d3" />
+<img width="1366" height="622" alt="DD" src="https://github.com/user-attachments/assets/efd8b94f-0aad-4a67-8067-58ff170d6e39" />
 
 ## 🔍Step 3: Initial Data Analysis
 
@@ -110,7 +110,7 @@ The asset register was developed by consolidating the identified asset reference
 | LAB-02 | Consultation; Installation; Repair | Not specified |
 | LAB-03 | Installation; Repair | Not specified |
 
-<img width="919" height="384" alt="T01-assest" src="https://github.com/user-attachments/assets/0aca82db-f1ee-4619-a9f9-21874b78bfae" />
+<img width="1366" height="622" alt="asset relation" src="https://github.com/user-attachments/assets/75a71cf5-d6a7-4ad0-a057-13049c8ed206" />
 
 ## 🧪Step 5: Data Validation and Testing
 
