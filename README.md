@@ -128,6 +128,42 @@ Three validation cases were executed to assess the asset register's completeness
 
 <img width="1132" height="423" alt="Validation" src="https://github.com/user-attachments/assets/bbbf1f3b-e72d-4ef8-b6dd-a386e14cc76f" />
 
+## 🐞 Problems Encountered & Solutions
+
+During the project, attention was given to maintaining data integrity and avoiding modifications to the original datasets.
+
+**Solution:** Original CSV files were preserved in `Data/Input`, while working copies, the asset register, and validation test files were maintained in `Data/Output`.
+
+## 💡 What I Learned
+
+Through this project, I gained practical experience in:
+
+1. **CSV Data Analysis:** Inspecting structured datasets using Linux command-line tools.
+2. **Asset Identification:** Identifying lab assets and mapping their associated services.
+3. **Asset Register Development:** Consolidating asset information into a structured inventory.
+4. **Data Validation:** Creating test scenarios for normal, empty, and invalid input.
+5. **Data Integrity:** Preserving original datasets while performing analysis on working copies.
+6. **Technical Documentation:** Recording procedures, test results, and evidence for reproducibility.
+
+## 🔐 Security & Ethical Use
+
+This project used fictional datasets within a controlled learning environment. No production systems, real organizational assets, or unauthorized data were involved.
+
+## 🔗 Tools & Resources
+
+- **Kali Linux:** https://www.kali.org/
+- **GNU Awk:** https://www.gnu.org/software/gawk/
+
+## 👤 Author
+
+**Amon Alex**  
+Cybersecurity Student | Electronics & Telecommunications
+
+**LinkedIn:** [Amon Alex](https://www.linkedin.com/in/amon-lowasa-60877a42a/)
+
+## **📌 Project Information**
+
+**Organization:** SWYNEX Technologies | **Program:** Cybersecurity Internship | **Domain:** Cloud & Emerging Technology | **Task:** Task 01 – Inventory Lab Assets | **Repository:** GitHub
 
 
 
