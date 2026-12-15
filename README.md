@@ -112,7 +112,48 @@ The asset register was developed by consolidating the identified asset reference
 
 <img width="1366" height="622" alt="asset relation" src="https://github.com/user-attachments/assets/75a71cf5-d6a7-4ad0-a057-13049c8ed206" />
 
-## 🧪Step 5: Data Validation and Testing
+## 🧪 Step 5: Empty Input Validation (T02)
+
+An empty test file was created using `touch` to simulate an input containing no data.
+
+```bash
+touch empty-input-test.csv
+```
+
+The file was checked using the following command:
+
+```bash
+if [ -s empty-input-test.csv ]; then
+    echo "FAIL: Input is not empty"
+else
+    echo "PASS: Empty input detected"
+fi
+```
+
+## 🧪 Step 6: Constraint Violation Validation (T03)
+
+A separate test file was created using `nano` to simulate a record with a missing asset identifier.
+
+```bash
+nano constraint-test.csv
+```
+
+The following test data was entered:
+
+```csv
+Asset,Associated Services,Owner
+,Installation,Not specified
+```
+
+The file was checked using `awk`:
+
+```bash
+awk -F',' 'NR>1 && $1=="" {
+    print "FAIL: Missing asset identifier at record", NR
+}' constraint-test.csv
+```
+
+## 🧪Step 7: Data Validation and Testing
 
 Three validation cases were executed to assess the asset register's completeness and its ability to detect invalid input.
 
