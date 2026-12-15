@@ -6,12 +6,12 @@ A practical cybersecurity lab project focused on asset inventory development, st
 
 <p align="center">
   <img src="https://img.shields.io/badge/Project-Asset%20Inventory-404040?style=flat-square&labelColor=C00000" />
-  <img src="https://img.shields.io/badge/Internship-Security%20Analyst-0070C0?style=flat-square&labelColor=000000" />
+  <img src="https://img.shields.io/badge/Role-Cybersecurity%20Intern-0070C0?style=flat-square&labelColor=000000" />
   <img src="https://img.shields.io/badge/Environment-Kali%20Linux-E87500?style=flat-square&labelColor=000000&logo=kalilinux&logoColor=white" />
-  <img src="https://img.shields.io/badge/Language-Python-3776AB?style=flat-square&labelColor=000000&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Library-Pandas-150458?style=flat-square&labelColor=000000" />
+  <img src="https://img.shields.io/badge/Tools-Linux%20CLI-404040?style=flat-square&labelColor=000000" />
   <img src="https://img.shields.io/badge/Data%20Format-CSV-238F89?style=flat-square&labelColor=000000" />
-  <img src="https://img.shields.io/badge/Focus-Data%20Validation-C00000?style=flat-square&labelColor=000000" />
+  <img src="https://img.shields.io/badge/Focus-Asset%20Inventory-C00000?style=flat-square&labelColor=000000" />
+  <img src="https://img.shields.io/badge/Focus-Data%20Validation-238F89?style=flat-square&labelColor=000000" />
   <img src="https://img.shields.io/badge/Platform-GitHub-404040?style=flat-square&labelColor=0070C0&logo=github&logoColor=white" />
   <img src="https://img.shields.io/badge/Organization-SWYNEX%20Technologies-404040?style=flat-square&labelColor=C00000" />
 </p>
