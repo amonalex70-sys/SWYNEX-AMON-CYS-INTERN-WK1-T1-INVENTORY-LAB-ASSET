@@ -54,8 +54,6 @@ CSV dataset inspection and analysis.
 - Documentation of assumptions and processing decisions.
 - Validation evidence and reproducible reporting.
 
-**Security Notice**: This exercise uses fictional practice data. No real client systems, production environments, or unauthorized accounts are accessed.
-
 ## 📂 Input Datasets and Workflow
 
 The project uses three supplied CSV files, each supporting a specific stage of the asset inventory and validation process.
@@ -65,12 +63,6 @@ The project uses three supplied CSV files, each supporting a specific stage of t
 | `practice-data.csv` | Primary input | Provides 24 practice records for asset identification and inventory development. |
 | `data-dictionary.csv` | Reference | Defines field meanings and guides data interpretation. |
 | `validation-template.csv` | Testing template | Records validation cases, expected results, observed results, and evidence. |
-
-### Data Preservation
-
-Original datasets are preserved in `data/input/`, while working copies are maintained in `data/output/` for analysis and processing.
-
-**Note:** The asset register is a project deliverable developed from the supplied data, not an original input file.
 
 ## 📖 Data Dictionary Analysis
 
@@ -85,8 +77,6 @@ The data dictionary defines the six fields contained in the practice dataset and
 | `event_type` | `access_denied` | Fictional event type. |
 | `decision` | `allow` | Fictional decision value. |
 
-**Key Observation:** The dictionary defines six fields but does not include an explicit owner field. Asset ownership must therefore be verified from the supplied information rather than assumed.
-
 <img width="672" height="163" alt="Data-dic-analysis" src="https://github.com/user-attachments/assets/783d64e6-a998-411f-af2c-bd11f64a14d3" />
 
 ## 🔍 Initial Data Analysis
@@ -100,9 +90,35 @@ The working dataset was examined using basic Linux command-line utilities to ide
 - Checked asset-to-service relationships.
 - Verified the available dataset fields and checked for ownership information.
 
-**Observation**: The dataset contains six fields and does not include an explicit owner field. Ownership information must therefore be verified from other supplied task materials before completing the asset register.
-
 <img width="1264" height="551" alt="Data-prac analysis of assest and service" src="https://github.com/user-attachments/assets/84aa3d06-4869-4933-992d-3e6850fe8c5b" />
+
+## 📋 Asset Register Development
+
+The asset register was developed by consolidating the identified asset references and their associated services from the practice dataset.
+
+### Inventory Summary
+
+| Asset | Associated Services | Owner |
+|---|---|---|
+| LAB-01 | Consultation; Installation | Not specified |
+| LAB-02 | Consultation; Installation; Repair | Not specified |
+| LAB-03 | Installation; Repair | Not specified |
+
+<img width="919" height="384" alt="T01-assest" src="https://github.com/user-attachments/assets/0aca82db-f1ee-4619-a9f9-21874b78bfae" />
+
+## 🧪 Data Validation and Testing
+
+Three validation cases were executed to assess the asset register's completeness and its ability to detect invalid input.
+
+| Test ID | Test Case | Expected Result | Observed Result | Status | Evidence |
+|---|---|---|---|---|---|
+| T01 | Normal input | Complete records | No incomplete asset records | PASS | `asset-register.csv` |
+| T02 | Missing or empty input | Empty input detected | Empty input detected | PASS | `empty-input-test.csv` |
+| T03 | Constraint violation | Missing asset identifier detected | Missing asset identifier detected | PASS | `constraint-test.csv` |
+
+<img width="1132" height="423" alt="Validation" src="https://github.com/user-attachments/assets/bbbf1f3b-e72d-4ef8-b6dd-a386e14cc76f" />
+
+
 
 
 
